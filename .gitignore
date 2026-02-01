@@ -1,0 +1,8 @@
+test/*
+temp/*
+.env
+logs/*
+executions/*
+venv/*
+env/*
+sample_analysis/*

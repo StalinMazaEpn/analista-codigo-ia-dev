@@ -19,6 +19,8 @@ Un servicio ligero en Python para auditar repositorios Git (con integración de 
 - Paquetes Python (ej.):
   - fastapi, uvicorn, python-dotenv, openai (o SDK Azure OpenAI), pydantic
 
+![alt](./project_flow.jpg)
+
 Instalación sugerida:
 ```bash
 pip install fastapi uvicorn python-dotenv openai
